@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="180" height="180" aria-label="Hermes">
+<circle cx="100" cy="100" r="92" fill="#FFE8B6"/>
+<rect x="45" y="62" width="110" height="80" rx="18" fill="#fff" stroke="#F4A261" stroke-width="6"/>
+<path d="M50 70 L100 108 L150 70" fill="none" stroke="#F4A261" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80" cy="120" r="6" fill="#3D3D3D"/><circle cx="120" cy="120" r="6" fill="#3D3D3D"/>
+<circle cx="82" cy="118" r="2" fill="#fff"/><circle cx="122" cy="118" r="2" fill="#fff"/>
+<ellipse cx="68" cy="132" rx="8" ry="5" fill="#FFB4A2"/><ellipse cx="132" cy="132" rx="8" ry="5" fill="#FFB4A2"/>
+<path d="M93 130 Q100 137 107 130" fill="none" stroke="#3D3D3D" stroke-width="4" stroke-linecap="round"/>
+<path d="M150 44 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2z" fill="#FFD166"/>
+</svg>
